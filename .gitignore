@@ -1,0 +1,11 @@
+.venv
+.creditcard.csv
+.idea
+
+Group_ID/data/raw/creditcard.csv
+
+*.csv
+
+.ipynb_checkpoints/
+
+.idea/
